@@ -85,6 +85,8 @@ public class ReminderView {
         swSecond.setChecked(Prefs.secondEnabled(act));
         updating = false;
         tvTime.setText(String.format(Locale.CHINA, "%02d:%02d", Prefs.hour(act), Prefs.minute(act)));
+        ((TextView) root.findViewById(R.id.tvRemindTitle)).setText(
+                String.format(Locale.CHINA, "每天 %02d:%02d 提醒写复盘", Prefs.hour(act), Prefs.minute(act)));
 
         boolean granted = Build.VERSION.SDK_INT < 33
                 || act.checkSelfPermission(Manifest.permission.POST_NOTIFICATIONS) == PackageManager.PERMISSION_GRANTED;
@@ -105,6 +107,8 @@ public class ReminderView {
         }
         tvPermState.setText(state);
         tvPermState.setTextColor(act.getColor((granted && enabled) ? R.color.green_dark : R.color.red));
+        ((TextView) root.findViewById(R.id.btnPerm)).setText(
+                (granted && enabled) ? "打开通知设置" : "去开启通知权限");
 
         long last = Prefs.lastRemindAt(act);
         if (last == 0) {
