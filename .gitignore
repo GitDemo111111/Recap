@@ -1,0 +1,18 @@
+# Gradle / Android Studio
+.gradle/
+build/
+app/build/
+local.properties
+.idea/
+*.iml
+captures/
+.externalNativeBuild/
+.cxx/
+
+# 系统 / 临时
+.DS_Store
+Thumbs.db
+*.log
+
+# 打包产物，不入库（APK 由发布页/本地构建产出）
+*.apk

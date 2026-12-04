@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">复盘笔记</string>
+    <string name="title">复盘笔记</string>
+    <string name="export">导出</string>
+    <string name="tips">技巧</string>
+    <string name="tab_diary">日记</string>
+    <string name="tab_calendar">日历</string>
+    <string name="tab_reminder">提醒</string>
+    <string name="up">看涨</string>
+    <string name="down">看跌</string>
+    <string name="today">今天</string>
+    <string name="note_hint">记录今天的操作、逻辑、情绪……</string>
+    <string name="stance_hint">先选方向：看涨 = 红，看跌 = 绿</string>
+    <string name="not_written">还没有写</string>
+</resources>
